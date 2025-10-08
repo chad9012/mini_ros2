@@ -1,0 +1,10 @@
+<launch>
+  <!-- Sensor Calibration Node -->
+  <node name="servo_calibration" package="mini_control" executable="servo_calibration" output="screen"/>
+
+  <!-- Sensor Interface Node -->
+  <node name="serial_node" package="rosserial_python" executable="serial_node.py" output="screen">
+    <param name="port" value="/dev/ttyS0"/> <!-- HW Serial -->
+    <param name="baud" value="500000"/>  <!-- must match Teensy -->
+  </node>
+</launch>

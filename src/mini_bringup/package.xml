@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>mini_bringup</name>
+  <version>0.0.0</version>
+  <description>Launch and configuration files for Spot mini robot in ROS 2.</description>
+  <maintainer email="chandan22102@iiitnr.edu.in">chandan</maintainer>
+  <license>Apache-2.0</license>
+
+  <!-- Build tool -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- Dependencies for launch files -->
+  <depend>rclcpp</depend>
+
+  <depend>controller_manager</depend>
+  <!-- <depend>robot_state_publisher</depend>
+  <depend>ros2_control_node</depend>
+  <depend>gazebo_ros</depend>
+  <depend>rosserial_python</depend>
+  <depend>joy</depend>
+  <depend>xacro</depend> -->
+
+  <!-- Linting dependencies -->
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
+

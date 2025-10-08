@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""
+DESCRIPTION:
+
+SUBSCRIBERS:
+"""
+
+from __future__ import division
+import sys
+import numpy as np
+
+import rclpy
+from rclpy.node import Node
+
+from mini_interfaces.srv import CalibServo
+from mini_interfaces.msg import JointPulse
+
+import rospkg
+rospack = rospkg.RosPack()
+
+sys.path.append(rospack.get_path('mini_control') + '/../')
+sys.path.append('../../')
+
+
+class ServoCalibrator(Node):
+    def __init__(self):
+        super().__init__('servo_calibrator')
+
+        # Create ROS2 service
+        self.serv = self.create_service(
+            CalibServo,
+            'servo_calibrator',
+            self.calib_service_cb
+        )
+
+        # Publisher for sending servo pulse commands
+        self.jp_pub = self.create_publisher(JointPulse, 'spot/pulse', 10)
+
+        self.get_logger().info(
+            "ServoCalibrator node initialized. Waiting for service calls..."
+        )
+
+    def calib_service_cb(self, req, res):
+        """ Requests a servo to be moved to a certain position
+
+            Args: req
+            Returns: response
+        """
+        try:
+            jp_msg = JointPulse()
+
+            jp_msg.servo_num = req.servo_num
+            jp_msg.servo_pulse = req.servo_pulse
+
+            self.jp_pub.publish(jp_msg)
+            res.response = "Servo Command Sent."
+            self.get_logger().info(
+                f"Servo {req.servo_num} -> Pulse {req.servo_pulse} µs"
+            )
+        except Exception as e:
+            res.response = f"FAILED to send Servo Command: {e}"
+            self.get_logger().error(res.response)
+
+        return res
+
+
+def main(args=None):
+    """ The main() function. """
+    rclpy.init(args=args)
+    srv_calib = ServoCalibrator()
+
+    srv_calib.get_logger().info(
+        "Use the 'servo_calibrator' service (Pulse Width Unit is µs, nominal ~500-2500)."
+    )
+
+    try:
+        rclpy.spin(srv_calib)
+    except KeyboardInterrupt:
+        srv_calib.get_logger().info("ServoCalibrator stopped cleanly.")
+    finally:
+        srv_calib.destroy_node()
+        rclpy.shutdown()
+
+
+if __name__ == '__main__':
+    main()

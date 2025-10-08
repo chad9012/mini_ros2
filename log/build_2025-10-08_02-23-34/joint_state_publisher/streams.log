@@ -1,0 +1,37 @@
+[4.759s] Invoking command in '/home/chandan/mini_ros2/src/joint_state_publisher/joint_state_publisher': PYTHONPATH=/home/chandan/mini_ros2/build/joint_state_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chandan/mini_ros2/install/joint_state_publisher/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/joint_state_publisher build --build-base /home/chandan/mini_ros2/build/joint_state_publisher/build install --record /home/chandan/mini_ros2/build/joint_state_publisher/install.log --single-version-externally-managed install_data
+[5.512s] running egg_info
+[5.512s] creating ../../../build/joint_state_publisher/joint_state_publisher.egg-info
+[5.512s] writing ../../../build/joint_state_publisher/joint_state_publisher.egg-info/PKG-INFO
+[5.513s] writing dependency_links to ../../../build/joint_state_publisher/joint_state_publisher.egg-info/dependency_links.txt
+[5.513s] writing entry points to ../../../build/joint_state_publisher/joint_state_publisher.egg-info/entry_points.txt
+[5.513s] writing requirements to ../../../build/joint_state_publisher/joint_state_publisher.egg-info/requires.txt
+[5.513s] writing top-level names to ../../../build/joint_state_publisher/joint_state_publisher.egg-info/top_level.txt
+[5.513s] writing manifest file '../../../build/joint_state_publisher/joint_state_publisher.egg-info/SOURCES.txt'
+[5.548s] reading manifest file '../../../build/joint_state_publisher/joint_state_publisher.egg-info/SOURCES.txt'
+[5.549s] writing manifest file '../../../build/joint_state_publisher/joint_state_publisher.egg-info/SOURCES.txt'
+[5.549s] running build
+[5.549s] running build_py
+[5.549s] creating /home/chandan/mini_ros2/build/joint_state_publisher/build
+[5.549s] creating /home/chandan/mini_ros2/build/joint_state_publisher/build/lib
+[5.550s] creating /home/chandan/mini_ros2/build/joint_state_publisher/build/lib/joint_state_publisher
+[5.550s] copying joint_state_publisher/joint_state_publisher.py -> /home/chandan/mini_ros2/build/joint_state_publisher/build/lib/joint_state_publisher
+[5.550s] copying joint_state_publisher/__init__.py -> /home/chandan/mini_ros2/build/joint_state_publisher/build/lib/joint_state_publisher
+[5.550s] running install
+[5.554s] running install_lib
+[5.555s] creating /home/chandan/mini_ros2/install/joint_state_publisher/lib/python3.8/site-packages/joint_state_publisher
+[5.555s] copying /home/chandan/mini_ros2/build/joint_state_publisher/build/lib/joint_state_publisher/joint_state_publisher.py -> /home/chandan/mini_ros2/install/joint_state_publisher/lib/python3.8/site-packages/joint_state_publisher
+[5.555s] copying /home/chandan/mini_ros2/build/joint_state_publisher/build/lib/joint_state_publisher/__init__.py -> /home/chandan/mini_ros2/install/joint_state_publisher/lib/python3.8/site-packages/joint_state_publisher
+[5.557s] byte-compiling /home/chandan/mini_ros2/install/joint_state_publisher/lib/python3.8/site-packages/joint_state_publisher/joint_state_publisher.py to joint_state_publisher.cpython-38.pyc
+[5.562s] byte-compiling /home/chandan/mini_ros2/install/joint_state_publisher/lib/python3.8/site-packages/joint_state_publisher/__init__.py to __init__.cpython-38.pyc
+[5.562s] running install_data
+[5.563s] creating /home/chandan/mini_ros2/install/joint_state_publisher/share/ament_index
+[5.563s] creating /home/chandan/mini_ros2/install/joint_state_publisher/share/ament_index/resource_index
+[5.563s] creating /home/chandan/mini_ros2/install/joint_state_publisher/share/ament_index/resource_index/packages
+[5.563s] copying resource/joint_state_publisher -> /home/chandan/mini_ros2/install/joint_state_publisher/share/ament_index/resource_index/packages
+[5.564s] copying package.xml -> /home/chandan/mini_ros2/install/joint_state_publisher/share/joint_state_publisher
+[5.564s] running install_egg_info
+[5.568s] Copying ../../../build/joint_state_publisher/joint_state_publisher.egg-info to /home/chandan/mini_ros2/install/joint_state_publisher/lib/python3.8/site-packages/joint_state_publisher-2.4.0-py3.8.egg-info
+[5.569s] running install_scripts
+[5.601s] Installing joint_state_publisher script to /home/chandan/mini_ros2/install/joint_state_publisher/lib/joint_state_publisher
+[5.601s] writing list of installed files to '/home/chandan/mini_ros2/build/joint_state_publisher/install.log'
+[5.649s] Invoked command in '/home/chandan/mini_ros2/src/joint_state_publisher/joint_state_publisher' returned '0': PYTHONPATH=/home/chandan/mini_ros2/build/joint_state_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/chandan/mini_ros2/install/joint_state_publisher/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/joint_state_publisher build --build-base /home/chandan/mini_ros2/build/joint_state_publisher/build install --record /home/chandan/mini_ros2/build/joint_state_publisher/install.log --single-version-externally-managed install_data

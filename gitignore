@@ -1,0 +1,18 @@
+# Create .gitignore file
+cat > .gitignore << EOF
+# ROS2 build and development files
+install/
+log/
+build/
+*/build/
+*/install/
+*/log/
+
+# System and IDE files
+*.swp
+*.swo
+*~
+.DS_Store
+.vscode/
+.idea/
+

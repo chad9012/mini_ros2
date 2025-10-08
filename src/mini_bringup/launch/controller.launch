@@ -1,0 +1,15 @@
+<launch>
+  <!-- Load joint controller configurations from YAML file to parameter server -->
+  <node pkg="rcl_yaml_param_parser" exec="param_parser" name="load_control_params" output="screen">
+    <param name="yaml_file" value="$(find mini_bringup)/config/control.yaml"/>
+  </node>
+
+  <!-- Load the controllers -->
+  <node name="controller_spawner" package="controller_manager" executable="spawner" output="screen"
+        args="joint_group_position_controller joint_states_controller" namespace="/spot"/>
+
+  <!-- Convert joint states to TF transforms for rviz, etc -->
+  <node name="robot_state_publisher" package="robot_state_publisher" executable="robot_state_publisher" output="screen">
+    <remap from="/joint_states" to="/spot/joint_states"/>
+  </node>
+</launch>

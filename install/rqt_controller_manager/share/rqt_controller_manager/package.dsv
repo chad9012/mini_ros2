@@ -1,0 +1,3 @@
+source;share/rqt_controller_manager/hook/pythonpath.ps1
+source;share/rqt_controller_manager/hook/pythonpath.dsv
+source;share/rqt_controller_manager/hook/pythonpath.sh

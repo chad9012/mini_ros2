@@ -1,0 +1,182 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10
+					]
+				},
+				{
+					"build" : "gtest",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "/home/chandan/ros2_humble/install/gtest_vendor/src/gtest_vendor",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "robot_state_publisher",
+					"targetIndexes" : 
+					[
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "gtest",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "gtest::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest-ac417cdc4c7c7736ba02.json",
+					"name" : "gtest",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "gtest_main::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest_main-8de016f542536c362aef.json",
+					"name" : "gtest_main",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_state_publisher::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_state_publisher-c8a2a33e4801b18aafa8.json",
+					"name" : "robot_state_publisher",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_state_publisher_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_state_publisher_node-f2c7f153108a6e7a0c72.json",
+					"name" : "robot_state_publisher_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_state_publisher_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_state_publisher_uninstall-cf4b8f9acb066b718cde.json",
+					"name" : "robot_state_publisher_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_change_mimic_joint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_change_mimic_joint-45b57abf10fa633cd56d.json",
+					"name" : "test_change_mimic_joint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_two_links_change_fixed_joint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_two_links_change_fixed_joint-e162f685dcdb1488f263.json",
+					"name" : "test_two_links_change_fixed_joint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_two_links_fixed_joint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_two_links_fixed_joint-9746927dfd66553ae5b4.json",
+					"name" : "test_two_links_fixed_joint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_two_links_fixed_joint_prefix::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_two_links_fixed_joint_prefix-7edf69f52cd6778c140f.json",
+					"name" : "test_two_links_fixed_joint_prefix",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_two_links_moving_joint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_two_links_moving_joint-4f20d6342cfff68a88c9.json",
+					"name" : "test_two_links_moving_joint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-7381ca16e4ec24bfc610.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/chandan/mini_ros2/build/robot_state_publisher",
+		"source" : "/home/chandan/mini_ros2/src/robot_state_publisher"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 0
+	}
+}

@@ -1,0 +1,33 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/mini_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/agent_data__type_support.cpp.o"
+  "CMakeFiles/mini_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/contact_data__type_support.cpp.o"
+  "CMakeFiles/mini_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/imu_data__type_support.cpp.o"
+  "CMakeFiles/mini_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/joint_angles__type_support.cpp.o"
+  "CMakeFiles/mini_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/joint_pulse__type_support.cpp.o"
+  "CMakeFiles/mini_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/joy_buttons__type_support.cpp.o"
+  "CMakeFiles/mini_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/mini_cmd__type_support.cpp.o"
+  "CMakeFiles/mini_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mini_interfaces/srv/detail/calib_servo__type_support.cpp.o"
+  "libmini_interfaces__rosidl_typesupport_introspection_cpp.pdb"
+  "libmini_interfaces__rosidl_typesupport_introspection_cpp.so"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/agent_data__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/agent_data__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/contact_data__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/contact_data__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/imu_data__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/imu_data__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/joint_angles__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/joint_angles__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/joint_pulse__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/joint_pulse__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/joy_buttons__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/joy_buttons__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/mini_cmd__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/msg/detail/mini_cmd__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/srv/detail/calib_servo__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/mini_interfaces/srv/detail/calib_servo__type_support.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/mini_interfaces__rosidl_typesupport_introspection_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

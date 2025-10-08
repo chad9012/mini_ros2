@@ -1,0 +1,13 @@
+{
+  "package_name": "mini_interfaces",
+  "non_idl_tuples": [
+    "/home/chandan/mini_ros2/src/mini_interfaces:msg/MiniCmd.msg",
+    "/home/chandan/mini_ros2/src/mini_interfaces:msg/JoyButtons.msg",
+    "/home/chandan/mini_ros2/src/mini_interfaces:msg/IMUData.msg",
+    "/home/chandan/mini_ros2/src/mini_interfaces:msg/ContactData.msg",
+    "/home/chandan/mini_ros2/src/mini_interfaces:msg/AgentData.msg",
+    "/home/chandan/mini_ros2/src/mini_interfaces:msg/JointAngles.msg",
+    "/home/chandan/mini_ros2/src/mini_interfaces:msg/JointPulse.msg",
+    "/home/chandan/mini_ros2/src/mini_interfaces:srv/CalibServo.srv"
+  ]
+}

@@ -1,0 +1,2 @@
+Invoking command in '/home/chandan/mini_ros2/build/rosserial_msgs': /usr/bin/cmake /home/chandan/mini_ros2/src/rosserial/rosserial_msgs -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/chandan/mini_ros2/install/rosserial_msgs
+Invoked command in '/home/chandan/mini_ros2/build/rosserial_msgs' returned '1': /usr/bin/cmake /home/chandan/mini_ros2/src/rosserial/rosserial_msgs -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/chandan/mini_ros2/install/rosserial_msgs

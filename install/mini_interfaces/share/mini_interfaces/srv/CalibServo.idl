@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from mini_interfaces/srv/CalibServo.srv
+// generated code does not contain a copyright notice
+
+
+module mini_interfaces {
+  module srv {
+    @verbatim (language="comment", text=
+      "Request")
+    struct CalibServo_Request {
+      int8 servo_num;
+
+      int32 servo_pulse;
+    };
+    @verbatim (language="comment", text=
+      "Response")
+    struct CalibServo_Response {
+      string response;
+    };
+  };
+};

@@ -1,0 +1,8 @@
+[0.000000] (-) TimerEvent: {}
+[0.000381] (-) JobUnselected: {'identifier': 'joint_state_publisher'}
+[0.000410] (-) JobUnselected: {'identifier': 'joint_state_publisher_gui'}
+[0.000463] (-) JobUnselected: {'identifier': 'ros2_controllers_test_nodes'}
+[0.000487] (-) JobUnselected: {'identifier': 'ros2controlcli'}
+[0.000545] (-) JobUnselected: {'identifier': 'rqt_controller_manager'}
+[0.000594] (-) JobUnselected: {'identifier': 'rqt_joint_trajectory_controller'}
+[0.000650] (-) EventReactorShutdown: {}

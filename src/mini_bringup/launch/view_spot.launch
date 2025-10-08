@@ -1,0 +1,28 @@
+<launch>
+  <!-- Load the URDF into the robot_description parameter using xacro -->
+  <param name="robot_description" command="xacro '$(find mini_description)/urdf/spot.urdf.xacro'" />
+
+  <!-- Robot State Publisher -->
+  <node
+    name="robot_state_publisher"
+    package="robot_state_publisher"
+    executable="robot_state_publisher"
+    output="screen" />
+
+  <!-- Joint State Publisher GUI (optional) -->
+  <arg name="use_jsp_gui" default="True" doc="Launch the joint_state_publisher gui to publish joint angles"/>
+  <node
+    name="joint_state_publisher_gui"
+    package="joint_state_publisher_gui"
+    executable="joint_state_publisher_gui"
+    output="screen" />
+
+  <!-- RViz2 to visualize the robot -->
+  <node
+    name="rviz2"
+    package="rviz2"
+    executable="rviz2"
+    output="screen"
+    arguments="-d $(find mini_description)/rviz/spot.rviz"
+    required="true"/>
+</launch>

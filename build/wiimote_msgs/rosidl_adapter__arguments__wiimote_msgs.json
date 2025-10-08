@@ -1,0 +1,8 @@
+{
+  "package_name": "wiimote_msgs",
+  "non_idl_tuples": [
+    "/home/chandan/mini_ros2/src/joystick_drivers/wiimote_msgs:msg/IrSourceInfo.msg",
+    "/home/chandan/mini_ros2/src/joystick_drivers/wiimote_msgs:msg/State.msg",
+    "/home/chandan/mini_ros2/src/joystick_drivers/wiimote_msgs:msg/TimedSwitch.msg"
+  ]
+}

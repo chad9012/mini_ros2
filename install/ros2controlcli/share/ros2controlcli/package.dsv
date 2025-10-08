@@ -1,0 +1,3 @@
+source;share/ros2controlcli/hook/pythonpath.ps1
+source;share/ros2controlcli/hook/pythonpath.dsv
+source;share/ros2controlcli/hook/pythonpath.sh
