@@ -1,9 +1,0 @@
-[0.000000] (-) TimerEvent: {}
-[0.000246] (-) JobUnselected: {'identifier': 'mini_control'}
-[0.000275] (-) JobUnselected: {'identifier': 'mini_description'}
-[0.000453] (-) JobUnselected: {'identifier': 'mini_interfaces'}
-[0.000553] (-) JobUnselected: {'identifier': 'xacro'}
-[0.000661] (mini_bringup) JobQueued: {'identifier': 'mini_bringup', 'dependencies': OrderedDict([('xacro', '/home/chandan/mini_ros2/install/xacro')])}
-[0.000719] (mini_bringup) JobStarted: {'identifier': 'mini_bringup'}
-[0.037205] (mini_bringup) JobEnded: {'identifier': 'mini_bringup', 'rc': 1}
-[0.048027] (-) EventReactorShutdown: {}

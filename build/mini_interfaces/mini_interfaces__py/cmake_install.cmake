@@ -1,8 +1,8 @@
-# Install script for directory: /home/chandan/mini_ros2/build/mini_interfaces/mini_interfaces__py
+# Install script for directory: /home/vatsal_intern/mini_ros2/build/mini_interfaces/mini_interfaces__py
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/chandan/mini_ros2/install/mini_interfaces")
+  set(CMAKE_INSTALL_PREFIX "/home/vatsal_intern/mini_ros2/install/mini_interfaces")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -35,5 +35,10 @@ endif()
 # Is this installation the result of a crosscompile?
 if(NOT DEFINED CMAKE_CROSSCOMPILING)
   set(CMAKE_CROSSCOMPILING "FALSE")
+endif()
+
+# Set default install directory permissions.
+if(NOT DEFINED CMAKE_OBJDUMP)
+  set(CMAKE_OBJDUMP "/usr/bin/objdump")
 endif()
 

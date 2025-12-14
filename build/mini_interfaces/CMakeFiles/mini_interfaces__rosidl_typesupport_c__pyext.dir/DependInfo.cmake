@@ -1,47 +1,21 @@
+
+# Consider dependencies only in project.
+set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)
+
 # The set of languages for which implicit dependencies are needed:
 set(CMAKE_DEPENDS_LANGUAGES
-  "C"
-  )
-# The set of files for implicit dependencies of each language:
-set(CMAKE_DEPENDS_CHECK_C
-  "/home/chandan/mini_ros2/build/mini_interfaces/rosidl_generator_py/mini_interfaces/_mini_interfaces_s.ep.rosidl_typesupport_c.c" "/home/chandan/mini_ros2/build/mini_interfaces/CMakeFiles/mini_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/mini_interfaces/_mini_interfaces_s.ep.rosidl_typesupport_c.c.o"
-  )
-set(CMAKE_C_COMPILER_ID "GNU")
-
-# Preprocessor definitions for this target.
-set(CMAKE_TARGET_DEFINITIONS_C
-  "RCUTILS_ENABLE_FAULT_INJECTION"
-  "ROS_PACKAGE_NAME=\"mini_interfaces\""
-  "mini_interfaces__rosidl_typesupport_c__pyext_EXPORTS"
   )
 
-# The include file search paths:
-set(CMAKE_C_TARGET_INCLUDE_PATH
-  "rosidl_generator_c"
-  "rosidl_generator_py"
-  "/usr/include/python3.8"
-  "/home/chandan/ros2_humble/install/rosidl_typesupport_c/include/rosidl_typesupport_c"
-  "/home/chandan/ros2_humble/install/rosidl_runtime_c/include/rosidl_runtime_c"
-  "/home/chandan/ros2_humble/install/rosidl_typesupport_interface/include/rosidl_typesupport_interface"
-  "/home/chandan/ros2_humble/install/std_msgs/include/std_msgs"
-  "/home/chandan/ros2_humble/install/builtin_interfaces/include/builtin_interfaces"
-  "/home/chandan/ros2_humble/install/sensor_msgs/include/sensor_msgs"
-  "/home/chandan/ros2_humble/install/geometry_msgs/include/geometry_msgs"
-  "/home/chandan/ros2_humble/install/rmw/include/rmw"
-  "/home/chandan/ros2_humble/install/rcutils/include/rcutils"
-  "/home/chandan/ros2_humble/install/fastcdr/include"
-  "/home/chandan/ros2_humble/install/rosidl_runtime_cpp/include/rosidl_runtime_cpp"
-  "/home/chandan/ros2_humble/install/rosidl_typesupport_fastrtps_cpp/include/rosidl_typesupport_fastrtps_cpp"
-  "/home/chandan/ros2_humble/install/rosidl_typesupport_fastrtps_c/include/rosidl_typesupport_fastrtps_c"
-  "/home/chandan/ros2_humble/install/rosidl_typesupport_introspection_c/include/rosidl_typesupport_introspection_c"
-  "/home/chandan/ros2_humble/install/rosidl_typesupport_introspection_cpp/include/rosidl_typesupport_introspection_cpp"
+# The set of dependency files which are needed:
+set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/vatsal_intern/mini_ros2/build/mini_interfaces/rosidl_generator_py/mini_interfaces/_mini_interfaces_s.ep.rosidl_typesupport_c.c" "CMakeFiles/mini_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/mini_interfaces/_mini_interfaces_s.ep.rosidl_typesupport_c.c.o" "gcc" "CMakeFiles/mini_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/mini_interfaces/_mini_interfaces_s.ep.rosidl_typesupport_c.c.o.d"
   )
 
 # Targets to which this target links.
 set(CMAKE_TARGET_LINKED_INFO_FILES
-  "/home/chandan/mini_ros2/build/mini_interfaces/CMakeFiles/mini_interfaces__rosidl_generator_py.dir/DependInfo.cmake"
-  "/home/chandan/mini_ros2/build/mini_interfaces/CMakeFiles/mini_interfaces__rosidl_typesupport_c.dir/DependInfo.cmake"
-  "/home/chandan/mini_ros2/build/mini_interfaces/CMakeFiles/mini_interfaces__rosidl_generator_c.dir/DependInfo.cmake"
+  "/home/vatsal_intern/mini_ros2/build/mini_interfaces/CMakeFiles/mini_interfaces__rosidl_generator_py.dir/DependInfo.cmake"
+  "/home/vatsal_intern/mini_ros2/build/mini_interfaces/CMakeFiles/mini_interfaces__rosidl_typesupport_c.dir/DependInfo.cmake"
+  "/home/vatsal_intern/mini_ros2/build/mini_interfaces/CMakeFiles/mini_interfaces__rosidl_generator_c.dir/DependInfo.cmake"
   )
 
 # Fortran module output directory.

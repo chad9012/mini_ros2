@@ -1,8 +1,8 @@
-# Install script for directory: /home/chandan/mini_ros2/src/mini_description
+# Install script for directory: /home/vatsal_intern/mini_ros2/src/mini_description
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/chandan/mini_ros2/install/mini_description")
+  set(CMAKE_INSTALL_PREFIX "/home/vatsal_intern/mini_ros2/install/mini_description")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -37,79 +37,84 @@ if(NOT DEFINED CMAKE_CROSSCOMPILING)
   set(CMAKE_CROSSCOMPILING "FALSE")
 endif()
 
-if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/urdf" TYPE DIRECTORY FILES "/home/chandan/mini_ros2/src/mini_description/urdf/" FILES_MATCHING REGEX "/[^/]*\\.urdf$" REGEX "/[^/]*\\.xacro$")
+# Set default install directory permissions.
+if(NOT DEFINED CMAKE_OBJDUMP)
+  set(CMAKE_OBJDUMP "/usr/bin/objdump")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/stl" TYPE DIRECTORY FILES "/home/chandan/mini_ros2/src/mini_description/stl/")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/urdf" TYPE DIRECTORY FILES "/home/vatsal_intern/mini_ros2/src/mini_description/urdf/" FILES_MATCHING REGEX "/[^/]*\\.urdf$" REGEX "/[^/]*\\.xacro$")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/rviz" TYPE DIRECTORY FILES "/home/chandan/mini_ros2/src/mini_description/rviz/")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/stl" TYPE DIRECTORY FILES "/home/vatsal_intern/mini_ros2/src/mini_description/stl/")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/media" TYPE DIRECTORY FILES "/home/chandan/mini_ros2/src/mini_description/media/")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/rviz" TYPE DIRECTORY FILES "/home/vatsal_intern/mini_ros2/src/mini_description/rviz/")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/chandan/mini_ros2/build/mini_description/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/mini_description")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/media" TYPE DIRECTORY FILES "/home/vatsal_intern/mini_ros2/src/mini_description/media/")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/parent_prefix_path" TYPE FILE FILES "/home/chandan/mini_ros2/build/mini_description/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/mini_description")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/vatsal_intern/mini_ros2/build/mini_description/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/mini_description")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/environment" TYPE FILE FILES "/home/chandan/ros2_humble/install/ament_cmake_core/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/parent_prefix_path" TYPE FILE FILES "/home/vatsal_intern/mini_ros2/build/mini_description/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/mini_description")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/environment" TYPE FILE FILES "/home/chandan/mini_ros2/build/mini_description/ament_cmake_environment_hooks/ament_prefix_path.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/environment" TYPE FILE FILES "/opt/ros/humble/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.sh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/environment" TYPE FILE FILES "/home/chandan/ros2_humble/install/ament_cmake_core/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/environment" TYPE FILE FILES "/home/vatsal_intern/mini_ros2/build/mini_description/ament_cmake_environment_hooks/ament_prefix_path.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/environment" TYPE FILE FILES "/home/chandan/mini_ros2/build/mini_description/ament_cmake_environment_hooks/path.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/environment" TYPE FILE FILES "/opt/ros/humble/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description" TYPE FILE FILES "/home/chandan/mini_ros2/build/mini_description/ament_cmake_environment_hooks/local_setup.bash")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/environment" TYPE FILE FILES "/home/vatsal_intern/mini_ros2/build/mini_description/ament_cmake_environment_hooks/path.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description" TYPE FILE FILES "/home/chandan/mini_ros2/build/mini_description/ament_cmake_environment_hooks/local_setup.sh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description" TYPE FILE FILES "/home/vatsal_intern/mini_ros2/build/mini_description/ament_cmake_environment_hooks/local_setup.bash")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description" TYPE FILE FILES "/home/chandan/mini_ros2/build/mini_description/ament_cmake_environment_hooks/local_setup.zsh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description" TYPE FILE FILES "/home/vatsal_intern/mini_ros2/build/mini_description/ament_cmake_environment_hooks/local_setup.sh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description" TYPE FILE FILES "/home/chandan/mini_ros2/build/mini_description/ament_cmake_environment_hooks/local_setup.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description" TYPE FILE FILES "/home/vatsal_intern/mini_ros2/build/mini_description/ament_cmake_environment_hooks/local_setup.zsh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description" TYPE FILE FILES "/home/chandan/mini_ros2/build/mini_description/ament_cmake_environment_hooks/package.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description" TYPE FILE FILES "/home/vatsal_intern/mini_ros2/build/mini_description/ament_cmake_environment_hooks/local_setup.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/packages" TYPE FILE FILES "/home/chandan/mini_ros2/build/mini_description/ament_cmake_index/share/ament_index/resource_index/packages/mini_description")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description" TYPE FILE FILES "/home/vatsal_intern/mini_ros2/build/mini_description/ament_cmake_environment_hooks/package.dsv")
+endif()
+
+if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/packages" TYPE FILE FILES "/home/vatsal_intern/mini_ros2/build/mini_description/ament_cmake_index/share/ament_index/resource_index/packages/mini_description")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description/cmake" TYPE FILE FILES
-    "/home/chandan/mini_ros2/build/mini_description/ament_cmake_core/mini_descriptionConfig.cmake"
-    "/home/chandan/mini_ros2/build/mini_description/ament_cmake_core/mini_descriptionConfig-version.cmake"
+    "/home/vatsal_intern/mini_ros2/build/mini_description/ament_cmake_core/mini_descriptionConfig.cmake"
+    "/home/vatsal_intern/mini_ros2/build/mini_description/ament_cmake_core/mini_descriptionConfig-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description" TYPE FILE FILES "/home/chandan/mini_ros2/src/mini_description/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/mini_description" TYPE FILE FILES "/home/vatsal_intern/mini_ros2/src/mini_description/package.xml")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -120,5 +125,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/chandan/mini_ros2/build/mini_description/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/vatsal_intern/mini_ros2/build/mini_description/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

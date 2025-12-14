@@ -1,2 +1,2 @@
-/usr/bin/ar qc libmini_control_lib.a  CMakeFiles/mini_control_lib.dir/src/mini_ros/spot.cpp.o CMakeFiles/mini_control_lib.dir/src/mini_ros/teleop.cpp.o
+/usr/bin/ar qc libmini_control_lib.a CMakeFiles/mini_control_lib.dir/src/mini_ros/spot.cpp.o CMakeFiles/mini_control_lib.dir/src/mini_ros/teleop.cpp.o
 /usr/bin/ranlib libmini_control_lib.a

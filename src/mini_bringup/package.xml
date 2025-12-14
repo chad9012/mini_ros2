@@ -13,12 +13,12 @@
   <depend>rclcpp</depend>
 
   <depend>controller_manager</depend>
-  <!-- <depend>robot_state_publisher</depend>
+  <depend>robot_state_publisher</depend>
   <depend>ros2_control_node</depend>
   <depend>gazebo_ros</depend>
   <depend>rosserial_python</depend>
   <depend>joy</depend>
-  <depend>xacro</depend> -->
+  <depend>xacro</depend>
 
   <!-- Linting dependencies -->
   <test_depend>ament_lint_auto</test_depend>

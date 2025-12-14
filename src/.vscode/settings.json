@@ -488,5 +488,6 @@
         "/home/chandan/ros2_humble/install/ament_clang_tidy/lib/python3.8/site-packages",
         "/home/chandan/ros2_humble/build/ament_clang_format",
         "/home/chandan/ros2_humble/install/ament_clang_format/lib/python3.8/site-packages"
-    ]
+    ],
+    "ros.distro": "humble"
 }

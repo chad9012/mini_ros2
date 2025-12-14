@@ -481,8 +481,8 @@
 <xacro:quadruped_transmission leg="back_right"/>  
 
 <gazebo>
-	<plugin name="gazebo_ros_control" filename="libgazebo_ros_control.so">
-      <robotNamespace>/spot</robotNamespace>
+	<plugin name="gazebo_ros2_control" filename="libgazebo_ros2_control.so">
+      <!-- <robotNamespace>/spot</robotNamespace> -->
 	</plugin>
 </gazebo>
 

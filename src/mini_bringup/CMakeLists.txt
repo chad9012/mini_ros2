@@ -7,10 +7,10 @@ endif()
 
 # Find dependencies
 find_package(ament_cmake REQUIRED)
-#find_package(robot_state_publisher REQUIRED)
-#find_package(controller_manager REQUIRED)
-#find_package(gazebo_ros REQUIRED)
-#find_package(joy REQUIRED)
+find_package(robot_state_publisher REQUIRED)
+find_package(controller_manager REQUIRED)
+find_package(gazebo_ros REQUIRED)
+find_package(joy REQUIRED)
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)

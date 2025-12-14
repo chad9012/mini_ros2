@@ -1,5 +1,6 @@
 file(REMOVE_RECURSE
   "CMakeFiles/teleop_node.dir/src/teleop_node.cpp.o"
+  "CMakeFiles/teleop_node.dir/src/teleop_node.cpp.o.d"
   "teleop_node"
   "teleop_node.pdb"
 )
