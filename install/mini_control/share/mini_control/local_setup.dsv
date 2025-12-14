@@ -1,2 +1,1 @@
-source;share/mini_control/environment/ament_prefix_path.sh
-source;share/mini_control/environment/path.sh
+/home/vatsal_intern/mini_ros2/build/mini_control/ament_cmake_environment_hooks/local_setup.dsv

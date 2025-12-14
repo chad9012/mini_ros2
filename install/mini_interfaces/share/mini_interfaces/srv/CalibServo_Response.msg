@@ -1,3 +1,1 @@
-
-# Response
-string response
+/home/vatsal_intern/mini_ros2/build/mini_interfaces/rosidl_cmake/srv/CalibServo_Response.msg

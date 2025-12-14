@@ -1,1 +1,1 @@
-prepend-non-duplicate;LD_LIBRARY_PATH;lib
+/home/vatsal_intern/mini_ros2/build/mini_interfaces/ament_cmake_environment_hooks/library_path.dsv

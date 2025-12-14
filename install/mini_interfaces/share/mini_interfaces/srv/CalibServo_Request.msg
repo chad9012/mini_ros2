@@ -1,3 +1,1 @@
-# Request
-int8 servo_num
-int32 servo_pulse
+/home/vatsal_intern/mini_ros2/build/mini_interfaces/rosidl_cmake/srv/CalibServo_Request.msg

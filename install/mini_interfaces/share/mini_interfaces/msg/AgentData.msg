@@ -1,14 +1,1 @@
-float32 action0
-float32 action1
-float32 action2
-float32 action3
-float32 action4
-float32 action5
-float32 action6
-float32 action7
-float32 action8
-float32 action9
-float32 action10
-float32 action11
-float32 action12
-float32 action13
+/home/vatsal_intern/mini_ros2/src/mini_interfaces/msg/AgentData.msg

@@ -1,6 +1,1 @@
-# Request
-int8 servo_num
-int32 servo_pulse
----
-# Response
-string response
+/home/vatsal_intern/mini_ros2/src/mini_interfaces/srv/CalibServo.srv

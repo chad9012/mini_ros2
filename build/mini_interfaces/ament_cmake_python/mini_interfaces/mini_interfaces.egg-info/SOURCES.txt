@@ -4,13 +4,3 @@ mini_interfaces.egg-info/PKG-INFO
 mini_interfaces.egg-info/SOURCES.txt
 mini_interfaces.egg-info/dependency_links.txt
 mini_interfaces.egg-info/top_level.txt
-mini_interfaces/msg/__init__.py
-mini_interfaces/msg/_agent_data.py
-mini_interfaces/msg/_contact_data.py
-mini_interfaces/msg/_imu_data.py
-mini_interfaces/msg/_joint_angles.py
-mini_interfaces/msg/_joint_pulse.py
-mini_interfaces/msg/_joy_buttons.py
-mini_interfaces/msg/_mini_cmd.py
-mini_interfaces/srv/__init__.py
-mini_interfaces/srv/_calib_servo.py

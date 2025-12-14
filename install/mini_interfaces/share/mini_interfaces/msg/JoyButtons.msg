@@ -1,4 +1,1 @@
-int8 updown
-int8 leftright
-int8 left_bump
-int8 right_bump
+/home/vatsal_intern/mini_ros2/src/mini_interfaces/msg/JoyButtons.msg

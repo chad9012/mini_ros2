@@ -1,18 +1,1 @@
-// generated from rosidl_adapter/resource/msg.idl.em
-// with input from mini_interfaces/msg/JoyButtons.msg
-// generated code does not contain a copyright notice
-
-
-module mini_interfaces {
-  module msg {
-    struct JoyButtons {
-      int8 updown;
-
-      int8 leftright;
-
-      int8 left_bump;
-
-      int8 right_bump;
-    };
-  };
-};
+/home/vatsal_intern/mini_ros2/build/mini_interfaces/rosidl_adapter/mini_interfaces/msg/JoyButtons.idl

@@ -1,4 +1,1 @@
-bool fl
-bool fr
-bool bl
-bool br
+/home/vatsal_intern/mini_ros2/src/mini_interfaces/msg/ContactData.msg
